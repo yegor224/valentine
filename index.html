@@ -100,6 +100,11 @@ h1 {
 /* контент внутри тоже "радуется" */
 .media-card img,
 .media-card video {
+    width: 100%;
+    border-radius: 16px;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 1;
     transition: transform 0.4s ease;
 }
 
@@ -171,23 +176,23 @@ footer {
 
         <div class="gallery">
             <div class="media-card">
-                <img src="photo1.jpg">
+                <img src="photo1.jpg" alt="Мы вместе">
                 <div class="media-caption">Мы вместе 💞</div>
             </div>
 
             <div class="media-card">
-                <img src="photo2.jpg">
+                <img src="photo2.jpg" alt="Твоя улыбка">
                 <div class="media-caption">Твоя улыбка 😄</div>
             </div>
 
             <div class="media-card">
-                <img src="photo3.jpg">
+                <img src="photo3.jpg" alt="Мой любимый момент">
                 <div class="media-caption">Мой любимый момент 💚</div>
             </div>
 
             <div class="media-card">
                 <!-- можно заменить на <video> -->
-                <img src="photo4.jpg">
+                <img src="photo4.jpg" alt="И ещё один">
                 <div class="media-caption">И ещё один 🌸</div>
             </div>
         </div>
