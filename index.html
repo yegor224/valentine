@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>С 14 февраля 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================
+   🔧 ОБЩИЕ НАСТРОЙКИ
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    color: #2d2d2d;
+}
+
+/* =========================
+   🌄 ФОН САЙТА — МЕНЯЙ ЗДЕСЬ
+========================= */
+.background {
+    min-height: 100vh;
+
+    /* 🌸 РОЗОВО-ЗЕЛЁНЫЙ ГРАДИЕНТ */
+    background: linear-gradient(135deg, #ffd1dc, #ffe6f0, #c1f0c1);
+
+    /* 🖼️ КАРТИНКА */
+    /* background: url("background.jpg") center/cover no-repeat; */
+
+    /* 🎥 ВИДЕО — см. HTML ниже */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+/* =========================
+   💌 КАРТОЧКА
+========================= */
+.card {
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 32px;
+    padding: 42px;
+    max-width: 620px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 22px 45px rgba(0,0,0,0.16);
+    animation: fadeIn 1.2s ease;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 18px;
+    color: #c2185b;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 32px;
+    color: #666;
+}
+
+/* =========================
+   📸 ГАЛЕРЕЯ
+========================= */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.media-card {
+    background: linear-gradient(135deg, #fff0f5, #ffe6ee);
+    border-radius: 24px;
+    padding: 12px;
+    box-shadow: 0 10px 22px rgba(194,24,91,0.18);
+    transition: 
+        transform 0.4s cubic-bezier(.34,1.56,.64,1),
+        box-shadow 0.4s ease;
+    position: relative;
+}
+
+/* ✨ ПРИКОЛЬНАЯ АНИМАЦИЯ */
+.media-card:hover {
+    transform: translateY(-10px) rotate(-2deg) scale(1.04);
+    box-shadow:
+        0 20px 40px rgba(255,105,180,0.35),
+        0 0 25px rgba(144,238,144,0.4);
+}
+
+/* контент внутри тоже "радуется" */
+.media-card img,
+.media-card video {
+    transition: transform 0.4s ease;
+}
+
+.media-card:hover img,
+.media-card:hover video {
+    transform: scale(1.08) rotate(1deg);
+}
+
+
+.media-caption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #a84a6a;
+}
+
+/* =========================
+   💬 ТЕКСТ
+========================= */
+.text {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+    color: #444;
+}
+
+.text span {
+    color: #2e8b57;
+    font-weight: 600;
+}
+
+/* =========================
+   ✨ АНИМАЦИИ
+========================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    font-size: 14px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+
+    <!-- 🎥 Видео-фон (если нужно)
+    <video autoplay muted loop class="bg-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    -->
+
+    <div class="card">
+        <h1>С 14 февраля 💖🌸😊</h1>
+
+        <div class="subtitle">
+            Чуть-чуть розового,  
+            немного зелени и очень много чувств 💕
+        </div>
+
+        <div class="gallery">
+            <div class="media-card">
+                <img src="photo1.jpg">
+                <div class="media-caption">Мы вместе 💞</div>
+            </div>
+
+            <div class="media-card">
+                <img src="photo2.jpg">
+                <div class="media-caption">Твоя улыбка 😄</div>
+            </div>
+
+            <div class="media-card">
+                <img src="photo3.jpg">
+                <div class="media-caption">Мой любимый момент 💚</div>
+            </div>
+
+            <div class="media-card">
+                <!-- можно заменить на <video> -->
+                <img src="photo4.jpg">
+                <div class="media-caption">И ещё один 🌸</div>
+            </div>
+        </div>
+
+        <div class="text">
+            В этой открытке —  
+            немного <span>нежности</span>,  
+            немного <span>улыбок</span>  
+            и очень много <span>нас</span> 💖  
+            <br><br>
+            Спасибо тебе за тепло,  
+            за смех и за каждый день рядом 🌿
+        </div>
+
+        <footer>
+            С любовью и улыбкой 😊💐
+        </footer>
+    </div>
+
+</div>
+
+</body>
+</html>
