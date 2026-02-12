@@ -28,8 +28,19 @@ body {
 .background {
     min-height: 100vh;
 
-    /* 🌸 РОЗОВО-ЗЕЛЁНЫЙ ГРАДИЕНТ */
-    background: linear-gradient(135deg, #ffd1dc, #ffe6f0, #c1f0c1);
+    /* 🖼️ HELLO KITTY WALLPAPER + ЗАТЕМНЕНИЕ */
+    background: 
+        /* Полупрозрачное затемнение для читаемости */
+        linear-gradient(
+            rgba(255, 192, 203, 0.4),
+            rgba(255, 228, 225, 0.5),
+            rgba(193, 240, 193, 0.4)
+        ),
+        /* Hello Kitty wallpaper */
+        url("Hello%20Kitty%20Water%20Wallpaper.jpg") center/cover no-repeat fixed;
+
+    /* 🌸 РОЗОВО-ЗЕЛЁНЫЙ ГРАДИЕНТ (если нужен) */
+    /* background: linear-gradient(135deg, #ffd1dc, #ffe6f0, #c1f0c1); */
 
     /* 🖼️ КАРТИНКА */
     /* background: url("background.jpg") center/cover no-repeat; */
@@ -40,7 +51,169 @@ body {
     justify-content: center;
     align-items: center;
     padding: 40px 15px;
+    position: relative;
+    overflow: hidden;
 }
+
+/* 🎀 ПАДАЮЩАЯ АНИМАЦИЯ HELLO KITTY */
+.falling-elements {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.falling-element {
+    position: absolute;
+    font-size: 40px;
+    animation: fall linear infinite;
+    opacity: 0.9;
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.2));
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Разные позиции и задержки */
+.falling-elements .falling-element:nth-child(1) { left: 5%; animation-duration: 8s; animation-delay: 0s; font-size: 35px; }
+.falling-elements .falling-element:nth-child(2) { left: 15%; animation-duration: 10s; animation-delay: 1s; font-size: 45px; }
+.falling-elements .falling-element:nth-child(3) { left: 25%; animation-duration: 7s; animation-delay: 2s; font-size: 30px; }
+.falling-elements .falling-element:nth-child(4) { left: 35%; animation-duration: 9s; animation-delay: 0.5s; font-size: 50px; }
+.falling-elements .falling-element:nth-child(5) { left: 45%; animation-duration: 11s; animation-delay: 3s; font-size: 38px; }
+.falling-elements .falling-element:nth-child(6) { left: 55%; animation-duration: 8s; animation-delay: 1.5s; font-size: 42px; }
+.falling-elements .falling-element:nth-child(7) { left: 65%; animation-duration: 10s; animation-delay: 2.5s; font-size: 36px; }
+.falling-elements .falling-element:nth-child(8) { left: 75%; animation-duration: 9s; animation-delay: 0.8s; font-size: 48px; }
+.falling-elements .falling-element:nth-child(9) { left: 85%; animation-duration: 7s; animation-delay: 3.5s; font-size: 32px; }
+.falling-elements .falling-element:nth-child(10) { left: 95%; animation-duration: 12s; animation-delay: 1.2s; font-size: 44px; }
+.falling-elements .falling-element:nth-child(11) { left: 10%; animation-duration: 9s; animation-delay: 4s; font-size: 40px; }
+.falling-elements .falling-element:nth-child(12) { left: 30%; animation-duration: 8s; animation-delay: 2.2s; font-size: 46px; }
+.falling-elements .falling-element:nth-child(13) { left: 50%; animation-duration: 11s; animation-delay: 1.8s; font-size: 34px; }
+.falling-elements .falling-element:nth-child(14) { left: 70%; animation-duration: 10s; animation-delay: 3.8s; font-size: 42px; }
+.falling-elements .falling-element:nth-child(15) { left: 90%; animation-duration: 9s; animation-delay: 0.3s; font-size: 38px; }
+
+/* ✨ МЕРЦАЮЩИЕ ЗВЁЗДОЧКИ */
+.sparkles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.sparkle {
+    position: absolute;
+    font-size: 24px;
+    animation: sparkle 2s ease-in-out infinite;
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.8));
+}
+
+@keyframes sparkle {
+    0%, 100% { 
+        opacity: 0;
+        transform: scale(0.5) rotate(0deg);
+    }
+    50% { 
+        opacity: 1;
+        transform: scale(1.3) rotate(180deg);
+    }
+}
+
+/* Позиции для звёздочек */
+.sparkles .sparkle:nth-child(1) { top: 8%; left: 12%; animation-delay: 0s; }
+.sparkles .sparkle:nth-child(2) { top: 15%; left: 45%; animation-delay: 0.4s; }
+.sparkles .sparkle:nth-child(3) { top: 25%; left: 78%; animation-delay: 0.8s; }
+.sparkles .sparkle:nth-child(4) { top: 35%; left: 22%; animation-delay: 1.2s; }
+.sparkles .sparkle:nth-child(5) { top: 45%; left: 65%; animation-delay: 0.2s; }
+.sparkles .sparkle:nth-child(6) { top: 55%; left: 35%; animation-delay: 0.6s; }
+.sparkles .sparkle:nth-child(7) { top: 68%; left: 82%; animation-delay: 1s; }
+.sparkles .sparkle:nth-child(8) { top: 75%; left: 15%; animation-delay: 1.4s; }
+.sparkles .sparkle:nth-child(9) { top: 85%; left: 55%; animation-delay: 0.3s; }
+.sparkles .sparkle:nth-child(10) { top: 92%; left: 90%; animation-delay: 0.7s; }
+.sparkles .sparkle:nth-child(11) { top: 5%; left: 60%; animation-delay: 1.1s; }
+.sparkles .sparkle:nth-child(12) { top: 20%; left: 88%; animation-delay: 1.5s; }
+.sparkles .sparkle:nth-child(13) { top: 42%; left: 8%; animation-delay: 0.9s; }
+.sparkles .sparkle:nth-child(14) { top: 60%; left: 52%; animation-delay: 0.1s; }
+.sparkles .sparkle:nth-child(15) { top: 80%; left: 38%; animation-delay: 1.3s; }
+
+/* 🫧 ПЛАВАЮЩИЕ ПУЗЫРЬКИ */
+.bubbles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 998;
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    bottom: -100px;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9), rgba(255, 182, 193, 0.4));
+    border-radius: 50%;
+    animation: bubble linear infinite;
+}
+
+.bubble::before {
+    content: '';
+    position: absolute;
+    top: 15%;
+    left: 20%;
+    width: 20%;
+    height: 20%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.3));
+    border-radius: 50%;
+}
+
+@keyframes bubble {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    80% {
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateY(-100vh) scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* Размеры и позиции пузырьков */
+.bubbles .bubble:nth-child(1) { left: 10%; width: 30px; height: 30px; animation-duration: 12s; animation-delay: 0s; }
+.bubbles .bubble:nth-child(2) { left: 25%; width: 20px; height: 20px; animation-duration: 15s; animation-delay: 2s; }
+.bubbles .bubble:nth-child(3) { left: 40%; width: 35px; height: 35px; animation-duration: 10s; animation-delay: 4s; }
+.bubbles .bubble:nth-child(4) { left: 55%; width: 25px; height: 25px; animation-duration: 14s; animation-delay: 1s; }
+.bubbles .bubble:nth-child(5) { left: 70%; width: 40px; height: 40px; animation-duration: 11s; animation-delay: 3s; }
+.bubbles .bubble:nth-child(6) { left: 85%; width: 18px; height: 18px; animation-duration: 16s; animation-delay: 5s; }
+.bubbles .bubble:nth-child(7) { left: 5%; width: 28px; height: 28px; animation-duration: 13s; animation-delay: 2.5s; }
+.bubbles .bubble:nth-child(8) { left: 35%; width: 22px; height: 22px; animation-duration: 9s; animation-delay: 0.5s; }
+.bubbles .bubble:nth-child(9) { left: 60%; width: 32px; height: 32px; animation-duration: 17s; animation-delay: 3.5s; }
+.bubbles .bubble:nth-child(10) { left: 90%; width: 26px; height: 26px; animation-duration: 8s; animation-delay: 1.5s; }
 
 /* =========================
    💌 КАРТОЧКА
@@ -153,10 +326,232 @@ footer {
     font-size: 14px;
     color: #888;
 }
+
+/* =========================
+   📱 АДАПТИВНОСТЬ ПОД МОБИЛКИ
+========================= */
+
+/* Планшеты (до 768px) */
+@media (max-width: 768px) {
+    .background {
+        padding: 25px 12px;
+    }
+    
+    .card {
+        padding: 28px 22px;
+        max-width: 100%;
+        border-radius: 24px;
+    }
+    
+    h1 {
+        font-size: 28px;
+        margin-bottom: 14px;
+    }
+    
+    .subtitle {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+    
+    .gallery {
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+    
+    .media-card {
+        padding: 8px;
+        border-radius: 18px;
+    }
+    
+    .media-caption {
+        font-size: 12px;
+        margin-top: 6px;
+    }
+    
+    .text {
+        font-size: 15px;
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+    
+    footer {
+        font-size: 12px;
+    }
+    
+    /* Адаптация падающих элементов - меньше размер */
+    .falling-element {
+        font-size: 30px;
+    }
+    
+    /* Звёздочки поменьше */
+    .sparkle {
+        font-size: 18px;
+    }
+    
+    /* Пузыри поменьше */
+    .bubble {
+        width: 20px !important;
+        height: 20px !important;
+    }
+}
+
+/* Телефоны (до 480px) */
+@media (max-width: 480px) {
+    .background {
+        padding: 15px 10px;
+    }
+    
+    .card {
+        padding: 20px 16px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    }
+    
+    h1 {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+    
+    .subtitle {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+    
+    .gallery {
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+    
+    .text {
+        font-size: 14px;
+        margin-bottom: 16px;
+        line-height: 1.5;
+    }
+    
+    footer {
+        font-size: 11px;
+    }
+    
+    /* Ещё меньше падающие элементы */
+    .falling-element {
+        font-size: 26px;
+    }
+    
+    .sparkle {
+        font-size: 16px;
+    }
+    
+    .bubble {
+        width: 16px !important;
+        height: 16px !important;
+    }
+}
+
+/* Маленькие телефоны (до 360px) */
+@media (max-width: 360px) {
+    .card {
+        padding: 16px 12px;
+        border-radius: 16px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+    
+    .subtitle {
+        font-size: 12px;
+    }
+    
+    .gallery {
+        gap: 8px;
+    }
+    
+    .media-card {
+        padding: 6px;
+        border-radius: 14px;
+    }
+    
+    .text {
+        font-size: 13px;
+    }
+    
+    .falling-element {
+        font-size: 22px;
+    }
+    
+    .sparkle {
+        font-size: 14px;
+    }
+}
+
+/* Адаптация фона - cover для мобильных */
+@media (max-width: 768px) {
+    .background {
+        background: 
+            linear-gradient(
+                rgba(255, 192, 203, 0.5),
+                rgba(255, 228, 225, 0.6),
+                rgba(193, 240, 193, 0.5)
+            ),
+            url("Hello%20Kitty%20Water%20Wallpaper.jpg") center/cover no-repeat fixed;
+    }
+}
 </style>
 </head>
 
 <body>
+
+<!-- 🎀 ПАДАЮЩИЕ HELLO KITTY И ЦВЕТОЧКИ -->
+<div class="falling-elements">
+    <div class="falling-element">🎀</div>
+    <div class="falling-element">🌸</div>
+    <div class="falling-element">💖</div>
+    <div class="falling-element">🎀</div>
+    <div class="falling-element">🌸</div>
+    <div class="falling-element">💕</div>
+    <div class="falling-element">🎀</div>
+    <div class="falling-element">🌸</div>
+    <div class="falling-element">💖</div>
+    <div class="falling-element">🌸</div>
+    <div class="falling-element">🎀</div>
+    <div class="falling-element">💕</div>
+    <div class="falling-element">🌸</div>
+    <div class="falling-element">🎀</div>
+    <div class="falling-element">💖</div>
+</div>
+
+<!-- ✨ МЕРЦАЮЩИЕ ЗВЁЗДОЧКИ -->
+<div class="sparkles">
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">✨</div>
+</div>
+
+<!-- 🫧 ПЛАВАЮЩИЕ ПУЗЫРЬКИ -->
+<div class="bubbles">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+</div>
 
 <div class="background">
 
@@ -170,8 +565,8 @@ footer {
         <h1>С 14 февраля 💖🌸😊</h1>
 
         <div class="subtitle">
-            Чуть-чуть розового,  
-            немного зелени и очень много чувств 💕
+            Чуть-чуть розового и  
+            немного зелёнии  💕
         </div>
 
         <div class="gallery">
@@ -198,17 +593,17 @@ footer {
         </div>
 
         <div class="text">
-            В этой открытке —  
+            В этой валентинке —  
             немного <span>нежности</span>,  
             немного <span>улыбок</span>  
             и очень много <span>нас</span> 💖  
             <br><br>
             Спасибо тебе за тепло,  
-            за смех и за каждый день рядом 🌿
+            за смех и за каждый (почти) день рядом 🌿
         </div>
 
         <footer>
-            С любовью и улыбкой 😊💐
+            С любовью, Егорр 😊💐
         </footer>
     </div>
 
