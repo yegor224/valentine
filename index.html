@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<title>С 14 февраля 💖</title>
+<title>💖</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
@@ -20,23 +20,20 @@ body {
     min-height: 100vh;
     font-family: 'Montserrat', sans-serif;
     color: #2d2d2d;
+    overflow-x: hidden;
 }
 
 /* =========================
-   🌄 ФОН САЙТА — МЕНЯЙ ЗДЕСЬ
+   🌄 ФОН САЙТА
 ========================= */
 .background {
     min-height: 100vh;
-
-    /* 🖼️ HELLO KITTY WALLPAPER + ЗАТЕМНЕНИЕ */
     background: 
-        /* Полупрозрачное затемнение для читаемости */
         linear-gradient(
             rgba(255, 192, 203, 0.4),
             rgba(255, 228, 225, 0.5),
             rgba(193, 240, 193, 0.4)
         ),
-        /* Hello Kitty wallpaper */
         url("Hello%20Kitty%20Water%20Wallpaper.jpg") center/cover no-repeat fixed;
 
     display: flex;
@@ -47,7 +44,7 @@ body {
     overflow: hidden;
 }
 
-/* 🎀 ПАДАЮЩАЯ АНИМАЦИЯ HELLO KITTY */
+/* 🎀 ПАДАЮЩАЯ АНИМАЦИЯ */
 .falling-elements {
     position: fixed;
     top: 0;
@@ -84,7 +81,6 @@ body {
     }
 }
 
-/* Разные позиции и задержки */
 .falling-elements .falling-element:nth-child(1) { left: 5%; animation-duration: 8s; animation-delay: 0s; font-size: 35px; }
 .falling-elements .falling-element:nth-child(2) { left: 15%; animation-duration: 10s; animation-delay: 1s; font-size: 45px; }
 .falling-elements .falling-element:nth-child(3) { left: 25%; animation-duration: 7s; animation-delay: 2s; font-size: 30px; }
@@ -95,11 +91,6 @@ body {
 .falling-elements .falling-element:nth-child(8) { left: 75%; animation-duration: 9s; animation-delay: 0.8s; font-size: 48px; }
 .falling-elements .falling-element:nth-child(9) { left: 85%; animation-duration: 7s; animation-delay: 3.5s; font-size: 32px; }
 .falling-elements .falling-element:nth-child(10) { left: 95%; animation-duration: 12s; animation-delay: 1.2s; font-size: 44px; }
-.falling-elements .falling-element:nth-child(11) { left: 10%; animation-duration: 9s; animation-delay: 4s; font-size: 40px; }
-.falling-elements .falling-element:nth-child(12) { left: 30%; animation-duration: 8s; animation-delay: 2.2s; font-size: 46px; }
-.falling-elements .falling-element:nth-child(13) { left: 50%; animation-duration: 11s; animation-delay: 1.8s; font-size: 34px; }
-.falling-elements .falling-element:nth-child(14) { left: 70%; animation-duration: 10s; animation-delay: 3.8s; font-size: 42px; }
-.falling-elements .falling-element:nth-child(15) { left: 90%; animation-duration: 9s; animation-delay: 0.3s; font-size: 38px; }
 
 /* ✨ МЕРЦАЮЩИЕ ЗВЁЗДОЧКИ */
 .sparkles {
@@ -130,7 +121,6 @@ body {
     }
 }
 
-/* Позиции для звёздочек */
 .sparkles .sparkle:nth-child(1) { top: 8%; left: 12%; animation-delay: 0s; }
 .sparkles .sparkle:nth-child(2) { top: 15%; left: 45%; animation-delay: 0.4s; }
 .sparkles .sparkle:nth-child(3) { top: 25%; left: 78%; animation-delay: 0.8s; }
@@ -141,11 +131,6 @@ body {
 .sparkles .sparkle:nth-child(8) { top: 75%; left: 15%; animation-delay: 1.4s; }
 .sparkles .sparkle:nth-child(9) { top: 85%; left: 55%; animation-delay: 0.3s; }
 .sparkles .sparkle:nth-child(10) { top: 92%; left: 90%; animation-delay: 0.7s; }
-.sparkles .sparkle:nth-child(11) { top: 5%; left: 60%; animation-delay: 1.1s; }
-.sparkles .sparkle:nth-child(12) { top: 20%; left: 88%; animation-delay: 1.5s; }
-.sparkles .sparkle:nth-child(13) { top: 42%; left: 8%; animation-delay: 0.9s; }
-.sparkles .sparkle:nth-child(14) { top: 60%; left: 52%; animation-delay: 0.1s; }
-.sparkles .sparkle:nth-child(15) { top: 80%; left: 38%; animation-delay: 1.3s; }
 
 /* 🫧 ПЛАВАЮЩИЕ ПУЗЫРЬКИ */
 .bubbles {
@@ -195,17 +180,12 @@ body {
     }
 }
 
-/* Размеры и позиции пузырьков */
 .bubbles .bubble:nth-child(1) { left: 10%; width: 30px; height: 30px; animation-duration: 12s; animation-delay: 0s; }
 .bubbles .bubble:nth-child(2) { left: 25%; width: 20px; height: 20px; animation-duration: 15s; animation-delay: 2s; }
 .bubbles .bubble:nth-child(3) { left: 40%; width: 35px; height: 35px; animation-duration: 10s; animation-delay: 4s; }
 .bubbles .bubble:nth-child(4) { left: 55%; width: 25px; height: 25px; animation-duration: 14s; animation-delay: 1s; }
 .bubbles .bubble:nth-child(5) { left: 70%; width: 40px; height: 40px; animation-duration: 11s; animation-delay: 3s; }
 .bubbles .bubble:nth-child(6) { left: 85%; width: 18px; height: 18px; animation-duration: 16s; animation-delay: 5s; }
-.bubbles .bubble:nth-child(7) { left: 5%; width: 28px; height: 28px; animation-duration: 13s; animation-delay: 2.5s; }
-.bubbles .bubble:nth-child(8) { left: 35%; width: 22px; height: 22px; animation-duration: 9s; animation-delay: 0.5s; }
-.bubbles .bubble:nth-child(9) { left: 60%; width: 32px; height: 32px; animation-duration: 17s; animation-delay: 3.5s; }
-.bubbles .bubble:nth-child(10) { left: 90%; width: 26px; height: 26px; animation-duration: 8s; animation-delay: 1.5s; }
 
 /* =========================
    💌 КАРТОЧКА
@@ -214,95 +194,13 @@ body {
     background: rgba(255, 255, 255, 0.88);
     border-radius: 32px;
     padding: 42px;
-    max-width: 620px;
+    max-width: 520px;
     width: 100%;
     text-align: center;
     box-shadow: 0 22px 45px rgba(0,0,0,0.16);
     animation: fadeIn 1.2s ease;
 }
 
-h1 {
-    font-size: 40px;
-    margin-bottom: 18px;
-    color: #c2185b;
-}
-
-.subtitle {
-    font-size: 18px;
-    margin-bottom: 32px;
-    color: #666;
-}
-
-/* =========================
-   📸 ГАЛЕРЕЯ
-========================= */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    margin-bottom: 32px;
-}
-
-.media-card {
-    background: linear-gradient(135deg, #fff0f5, #ffe6ee);
-    border-radius: 24px;
-    padding: 12px;
-    box-shadow: 0 10px 22px rgba(194,24,91,0.18);
-    transition: 
-        transform 0.4s cubic-bezier(.34,1.56,.64,1),
-        box-shadow 0.4s ease;
-    position: relative;
-}
-
-/* ✨ ПРИКОЛЬНАЯ АНИМАЦИЯ */
-.media-card:hover {
-    transform: translateY(-10px) rotate(-2deg) scale(1.04);
-    box-shadow:
-        0 20px 40px rgba(255,105,180,0.35),
-        0 0 25px rgba(144,238,144,0.4);
-}
-
-/* контент внутри тоже "радуется" */
-.media-card img,
-.media-card video {
-    width: 100%;
-    border-radius: 16px;
-    display: block;
-    object-fit: cover;
-    aspect-ratio: 1;
-    transition: transform 0.4s ease;
-}
-
-.media-card:hover img,
-.media-card:hover video {
-    transform: scale(1.08) rotate(1deg);
-}
-
-
-.media-caption {
-    margin-top: 10px;
-    font-size: 14px;
-    color: #a84a6a;
-}
-
-/* =========================
-   💬 ТЕКСТ
-========================= */
-.text {
-    font-size: 18px;
-    line-height: 1.7;
-    margin-bottom: 28px;
-    color: #444;
-}
-
-.text span {
-    color: #2e8b57;
-    font-weight: 600;
-}
-
-/* =========================
-   ✨ АНИМАЦИИ
-========================= */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -314,16 +212,187 @@ h1 {
     }
 }
 
-footer {
-    font-size: 14px;
-    color: #888;
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #c2185b;
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #666;
+    line-height: 1.6;
 }
 
 /* =========================
-   📱 АДАПТИВНОСТЬ ПОД МОБИЛКИ
+   🔘 КНОПКИ
 ========================= */
+.btn-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
 
-/* Планшеты (до 768px) */
+.btn {
+    padding: 16px 40px;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.btn-yes {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    box-shadow: 0 8px 25px rgba(255, 20, 147, 0.4);
+}
+
+.btn-yes:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 35px rgba(255, 20, 147, 0.5);
+}
+
+.btn-no {
+    background: linear-gradient(135deg, #e0e0e0, #bdbdbd);
+    color: #666;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-no:hover {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+    color: white;
+}
+
+/* =========================
+   📊 ПРОГРЕСС БАР
+========================= */
+.progress-container {
+    margin: 30px 0;
+}
+
+.progress-bar-wrapper {
+    position: relative;
+    height: 50px;
+    background: linear-gradient(135deg, #fff0f5, #ffe6ee);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: inset 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #ff69b4, #ff1493, #ff6b6b);
+    border-radius: 25px;
+    transition: width 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 15px;
+    min-width: 60px;
+}
+
+.progress-bar::after {
+    content: '💖';
+    font-size: 20px;
+}
+
+.percent-display {
+    font-size: 48px;
+    font-weight: 700;
+    color: #c2185b;
+    margin: 20px 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.love-message {
+    font-size: 18px;
+    color: #e91e63;
+    font-weight: 600;
+    min-height: 30px;
+    margin-bottom: 20px;
+}
+
+/* Слайдер */
+.slider-container {
+    margin: 25px 0;
+}
+
+.slider {
+    width: 100%;
+    height: 12px;
+    border-radius: 6px;
+    outline: none;
+    -webkit-appearance: none;
+    background: linear-gradient(90deg, #ffb6c1, #ff69b4, #ff1493);
+    cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: white;
+    border: 4px solid #ff1493;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 20, 147, 0.4);
+    transition: transform 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.slider::-moz-range-thumb {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: white;
+    border: 4px solid #ff1493;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 20, 147, 0.4);
+}
+
+/* Кнопка перехода */
+.btn-valentine {
+    margin-top: 25px;
+    padding: 18px 45px;
+    font-size: 22px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(255, 20, 147, 0.5);
+    animation: pulse 2s infinite;
+    display: none;
+}
+
+.btn-valentine:hover {
+    transform: scale(1.05);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 10px 30px rgba(255, 20, 147, 0.5);
+    }
+    50% {
+        box-shadow: 0 10px 40px rgba(255, 20, 147, 0.7);
+    }
+}
+
+/* =========================
+   📱 АДАПТИВНОСТЬ
+========================= */
 @media (max-width: 768px) {
     .background {
         padding: 25px 12px;
@@ -337,37 +406,19 @@ footer {
     
     h1 {
         font-size: 28px;
-        margin-bottom: 14px;
     }
     
     .subtitle {
-        font-size: 15px;
-        margin-bottom: 24px;
+        font-size: 16px;
     }
     
-    .gallery {
-        gap: 12px;
-        margin-bottom: 24px;
+    .btn {
+        padding: 14px 30px;
+        font-size: 18px;
     }
     
-    .media-card {
-        padding: 8px;
-        border-radius: 18px;
-    }
-    
-    .media-caption {
-        font-size: 12px;
-        margin-top: 6px;
-    }
-    
-    .text {
-        font-size: 15px;
-        margin-bottom: 20px;
-        line-height: 1.6;
-    }
-    
-    footer {
-        font-size: 12px;
+    .percent-display {
+        font-size: 36px;
     }
     
     .falling-element {
@@ -384,227 +435,82 @@ footer {
     }
 }
 
-/* Телефоны (до 480px) */
 @media (max-width: 480px) {
-    .background {
-        padding: 15px 10px;
-    }
-    
     .card {
         padding: 20px 16px;
         border-radius: 20px;
-        box-shadow: 0 15px 35px rgba(0,0,0,0.12);
     }
     
     h1 {
         font-size: 24px;
-        margin-bottom: 12px;
     }
     
     .subtitle {
-        font-size: 13px;
-        margin-bottom: 18px;
-    }
-    
-    .gallery {
-        gap: 10px;
-        margin-bottom: 18px;
-    }
-    
-    .text {
         font-size: 14px;
-        margin-bottom: 16px;
-        line-height: 1.5;
     }
     
-    footer {
-        font-size: 11px;
-    }
-    
-    .falling-element {
-        font-size: 26px;
-    }
-    
-    .sparkle {
+    .btn {
+        padding: 12px 24px;
         font-size: 16px;
     }
     
-    .bubble {
-        width: 16px !important;
-        height: 16px !important;
-    }
-}
-
-/* Маленькие телефоны (до 360px) */
-@media (max-width: 360px) {
-    .card {
-        padding: 16px 12px;
-        border-radius: 16px;
+    .btn-group {
+        gap: 12px;
     }
     
-    h1 {
-        font-size: 22px;
+    .percent-display {
+        font-size: 28px;
     }
     
-    .subtitle {
-        font-size: 12px;
-    }
-    
-    .gallery {
-        gap: 8px;
-    }
-    
-    .media-card {
-        padding: 6px;
-        border-radius: 14px;
-    }
-    
-    .text {
-        font-size: 13px;
-    }
-    
-    .falling-element {
-        font-size: 22px;
-    }
-    
-    .sparkle {
+    .love-message {
         font-size: 14px;
     }
-}
-
-/* Адаптация фона - cover для мобильных */
-@media (max-width: 768px) {
-    .background {
-        background: 
-            linear-gradient(
-                rgba(255, 192, 203, 0.5),
-                rgba(255, 228, 225, 0.6),
-                rgba(193, 240, 193, 0.5)
-            ),
-            url("Hello%20Kitty%20Water%20Wallpaper.jpg") center/cover no-repeat fixed;
+    
+    .btn-valentine {
+        padding: 14px 30px;
+        font-size: 18px;
     }
 }
 
 /* =========================
-   💡 ЛАЙТБОКС - ПРОСМОТР ФОТО
+   📋 СТРАНИЦЫ
 ========================= */
-.lightbox {
-    position: fixed;
-    top: 0;
-    left: 0;
+.page {
+    display: none;
     width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.85);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 2000;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.4s ease, visibility 0.4s ease;
-    cursor: pointer;
-    padding: 40px;
 }
 
-.lightbox.active {
-    opacity: 1;
-    visibility: visible;
+.page.active {
+    display: block;
+    animation: fadeIn 0.8s ease;
 }
 
-.lightbox-image {
-    max-width: 90vw;
-    max-height: 85vh;
-    border-radius: 16px;
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
-    transform: scale(0.8) translateY(50px);
-    opacity: 0;
-    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
-    cursor: pointer;
+.heart-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
 }
 
-.lightbox.active .lightbox-image {
-    transform: scale(1) translateY(0);
-    opacity: 1;
-}
-
-.lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    font-size: 40px;
-    color: white;
-    cursor: pointer;
-    opacity: 0.7;
-    transition: opacity 0.3s ease, transform 0.3s ease;
-    z-index: 2001;
-}
-
-.lightbox-close:hover {
-    opacity: 1;
-    transform: rotate(90deg);
-}
-
-.lightbox-caption {
-    position: absolute;
-    bottom: 40px;
-    left: 50%;
-    transform: translateX(-50%);
-    color: white;
-    font-size: 18px;
-    font-family: 'Montserrat', sans-serif;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-    opacity: 0;
-    transition: opacity 0.5s ease 0.2s;
-}
-
-.lightbox.active .lightbox-caption {
-    opacity: 1;
-}
-
-/* Адаптация лайтбокса для мобильных */
-@media (max-width: 768px) {
-    .lightbox {
-        padding: 20px;
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
     }
-    
-    .lightbox-image {
-        max-width: 95vw;
-        max-height: 80vh;
-    }
-    
-    .lightbox-close {
-        font-size: 32px;
-        top: 15px;
-        right: 20px;
-    }
-    
-    .lightbox-caption {
-        font-size: 14px;
-        bottom: 20px;
+    50% {
+        transform: scale(1.1);
     }
 }
 
-@media (max-width: 480px) {
-    .lightbox-image {
-        max-width: 100%;
-        max-height: 75vh;
-    }
-    
-    .lightbox-close {
-        font-size: 28px;
-    }
-    
-    .lightbox-caption {
-        font-size: 12px;
-        bottom: 15px;
-    }
+.question {
+    font-size: 28px;
+    color: #c2185b;
+    font-weight: 700;
+    margin-bottom: 10px;
 }
 </style>
 </head>
-
 <body>
 
-<!-- 🎀 ПАДАЮЩИЕ HELLO KITTY И ЦВЕТОЧКИ -->
+<!-- АНИМАЦИИ -->
 <div class="falling-elements">
     <div class="falling-element">🎀</div>
     <div class="falling-element">🌸</div>
@@ -616,14 +522,8 @@ footer {
     <div class="falling-element">🌸</div>
     <div class="falling-element">💖</div>
     <div class="falling-element">🌸</div>
-    <div class="falling-element">🎀</div>
-    <div class="falling-element">💕</div>
-    <div class="falling-element">🌸</div>
-    <div class="falling-element">🎀</div>
-    <div class="falling-element">💖</div>
 </div>
 
-<!-- ✨ МЕРЦАЮЩИЕ ЗВЁЗДОЧКИ -->
 <div class="sparkles">
     <div class="sparkle">✨</div>
     <div class="sparkle">✨</div>
@@ -635,19 +535,9 @@ footer {
     <div class="sparkle">✨</div>
     <div class="sparkle">✨</div>
     <div class="sparkle">✨</div>
-    <div class="sparkle">✨</div>
-    <div class="sparkle">✨</div>
-    <div class="sparkle">✨</div>
-    <div class="sparkle">✨</div>
-    <div class="sparkle">✨</div>
 </div>
 
-<!-- 🫧 ПЛАВАЮЩИЕ ПУЗЫРЬКИ -->
 <div class="bubbles">
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
     <div class="bubble"></div>
     <div class="bubble"></div>
     <div class="bubble"></div>
@@ -657,126 +547,153 @@ footer {
 </div>
 
 <div class="background">
-
-    <!-- 💡 ЛАЙТБОКС -->
-    <div class="lightbox" id="lightbox">
-        <span class="lightbox-close" id="lightbox-close">✕</span>
-        <img src="" alt="" class="lightbox-image" id="lightbox-image">
-        <div class="lightbox-caption" id="lightbox-caption"></div>
-    </div>
-
     <div class="card">
-        <h1>С 14 февраля 💖🌸😊</h1>
-
-        <div class="subtitle" style="line-height: 1.9;">
-            <span style="color: #ff1493; font-weight: 700;">С днем всех влюбленных, зайчик 💕</span><br><br>
-            ЖМИ НА ФОТКИ!
+        
+        <!-- СТРАНИЦА 1: ВОПРОС -->
+        <div class="page active" id="page1">
+            <div class="heart-icon">💕</div>
+            <div class="question">Ты любишь меня?</div>
+            <div class="subtitle">Ответь честно... 💭</div>
+            
+            <div class="btn-group">
+                <button class="btn btn-yes" id="btnYes">Да 💖</button>
+                <button class="btn btn-no" id="btnNo">Нет 😢</button>
+            </div>
         </div>
         
-        <div style="text-align: center; margin-bottom: 15px;">
-            <span style="display: inline-block; transform: rotate(180deg); font-size: 28px;">👆</span>
+        <!-- СТРАНИЦА 2: ПРОГРЕСС БАР -->
+        <div class="page" id="page2">
+            <div class="heart-icon">💖</div>
+            <div class="question">На сколько процентов? 🤔</div>
+            <div class="subtitle">Выбери честно, но не жадничай 😉</div>
+            
+            <div class="progress-container">
+                <div class="progress-bar-wrapper">
+                    <div class="progress-bar" id="progressBar" style="width: 50%;"></div>
+                </div>
+            </div>
+            
+            <div class="percent-display"><span id="percentValue">50</span>%</div>
+            
+            <div class="love-message" id="loveMessage">Половинка сердца 💔</div>
+            
+            <div class="slider-container">
+                <input type="range" min="0" max="200" value="50" class="slider" id="loveSlider">
+            </div>
+            
+            <button class="btn-valentine" id="btnValentine">Перейти к валентинке 💌</button>
         </div>
         
-        <div class="gallery">
-            <div class="media-card">
-                <img src="photo1.jpg" alt="Мы вместе">
-                <div class="media-caption">Мы вместе 💞</div>
-            </div>
-
-            <div class="media-card">
-                <img src="photo2.jpg" alt="Твоя улыбка">
-                <div class="media-caption">Твоя улыбка 😄</div>
-            </div>
-
-            <div class="media-card">
-                <img src="photo3.jpg" alt="Мой любимый момент">
-                <div class="media-caption">Мой любимый момент 💚</div>
-            </div>
-
-            <div class="media-card">
-                <img src="photo4.jpg" alt="И ещё один">
-                <div class="media-caption">И ещё один 🌸</div>
-            </div>
-        </div>
-
-        <div class="text">
-            В этой валентинке —  
-            немного <span>нежности</span>,  
-            немного <span>улыбок</span>  
-            и очень много <span>нас</span> 💖  
-            <br><br>
-            Спасибо тебе за тепло,  
-            за смех и за каждый (почти) день рядом 🌿
-        </div>
-
-        <footer>
-            С любовью, Егорр 😊💐
-        </footer>
     </div>
-
 </div>
 
-<!-- 💡 JAVASCRIPT ДЛЯ ЛАЙТБОКСА -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImage = document.getElementById('lightbox-image');
-    const lightboxCaption = document.getElementById('lightbox-caption');
-    const lightboxClose = document.getElementById('lightbox-close');
-    const mediaCards = document.querySelectorAll('.media-card');
-    const mediaImages = document.querySelectorAll('.media-card img, .media-card video');
-
-    // Открытие лайтбокса при клике на фото
-    mediaImages.forEach((img, index) => {
-        img.addEventListener('click', function(e) {
-            e.stopPropagation();
-            
-            const card = mediaCards[index];
-            const caption = card.querySelector('.media-caption');
-            
-            if (this.tagName === 'IMG') {
-                lightboxImage.src = this.src;
-            } else if (this.tagName === 'VIDEO') {
-                lightboxImage.src = this.poster;
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+    const btnYes = document.getElementById('btnYes');
+    const btnNo = document.getElementById('btnNo');
+    const loveSlider = document.getElementById('loveSlider');
+    const progressBar = document.getElementById('progressBar');
+    const percentValue = document.getElementById('percentValue');
+    const loveMessage = document.getElementById('loveMessage');
+    const btnValentine = document.getElementById('btnValentine');
+    
+    // Сообщения в зависимости от процента
+    const messages = [
+        { max: 10, text: "Ну хотя бы чуть-чуть... 💕" },
+        { max: 25, text: "Маленькое, но сердечко! 💖" },
+        { max: 50, text: "Половинка сердца 💔" },
+        { max: 75, text: "Больше половины! 💗" },
+        { max: 100, text: "Почти всё сердце! 💕" },
+        { max: 150, text: "Ого, как много! 💖💖" },
+        { max: 200, text: "Ты самая-самая! 💘💘💘" }
+    ];
+    
+    function getMessage(percent) {
+        for (let msg of messages) {
+            if (percent <= msg.max) {
+                return msg.text;
             }
-            
-            lightboxImage.alt = this.alt || '';
-            lightboxCaption.textContent = caption ? caption.textContent : '';
-            
-            lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        });
-    });
-
-    // Закрытие лайтбокса
-    function closeLightbox() {
-        lightbox.classList.remove('active');
-        document.body.style.overflow = '';
+        }
+        return messages[messages.length - 1].text;
     }
-
-    // Закрытие при клике на крестик
-    lightboxClose.addEventListener('click', function(e) {
-        e.stopPropagation();
-        closeLightbox();
+    
+    // Кнопка "Да" - переход на страницу 2
+    btnYes.addEventListener('click', function() {
+        page1.classList.remove('active');
+        page2.classList.add('active');
     });
-
-    // Закрытие при клике на фон
-    lightbox.addEventListener('click', function(e) {
-        if (e.target === lightbox || e.target === lightboxImage) {
-            closeLightbox();
+    
+    // Кнопка "Нет" - убегает
+    let noClickCount = 0;
+    const noPositions = [
+        { x: 100, y: 0 },
+        { x: -100, y: 0 },
+        { x: 0, y: 100 },
+        { x: 0, y: -100 },
+        { x: 150, y: 50 },
+        { x: -150, y: -50 },
+        { x: 200, y: 0 },
+        { x: -200, y: 0 }
+    ];
+    
+    btnNo.addEventListener('mouseover', function() {
+        noClickCount++;
+        const pos = noPositions[Math.min(noClickCount - 1, noPositions.length - 1)];
+        
+        this.style.transform = `translate(${pos.x}px, ${pos.y}px)`;
+        this.style.transition = 'transform 0.3s ease';
+        
+        // Сброс позиции если слишком много кликов
+        if (noClickCount > 10) {
+            this.style.transform = 'translate(0, 0)';
+            noClickCount = 0;
         }
     });
-
-    // Закрытие при нажатии Escape
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && lightbox.classList.contains('active')) {
-            closeLightbox();
+    
+    // Также убегает при клике
+    btnNo.addEventListener('click', function(e) {
+        e.preventDefault();
+        noClickCount++;
+        const pos = noPositions[Math.min(noClickCount - 1, noPositions.length - 1)];
+        
+        this.style.transform = `translate(${pos.x}px, ${pos.y}px)`;
+        
+        // Показываем сообщение
+        if (noClickCount === 1) {
+            alert("Нельзя отвечать нет! Попробуй ещё раз 😊");
+        }
+        
+        if (noClickCount > 10) {
+            this.style.transform = 'translate(0, 0)';
+            noClickCount = 0;
         }
     });
-
-    // Курсор pointer при наведении на карточку
-    mediaCards.forEach(card => {
-        card.style.cursor = 'pointer';
+    
+    // Слайдер - изменение процента
+    loveSlider.addEventListener('input', function() {
+        const value = this.value;
+        
+        percentValue.textContent = value;
+        loveMessage.textContent = getMessage(parseInt(value));
+        
+        // Ширина прогресс бара (максимум 100%)
+        const width = Math.min(100, value);
+        progressBar.style.width = width + '%';
+        
+        // Показать кнопку если больше 100%
+        if (value > 100) {
+            btnValentine.style.display = 'inline-block';
+            loveMessage.textContent = "БОЛЬШЕ 100%! Ты меня обожаешь! 💘💘💘";
+        } else {
+            btnValentine.style.display = 'none';
+        }
+    });
+    
+    // Переход к валентинке
+    btnValentine.addEventListener('click', function() {
+        window.location.href = 'valentine.html';
     });
 });
 </script>
